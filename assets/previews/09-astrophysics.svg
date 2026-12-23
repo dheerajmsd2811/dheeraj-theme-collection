@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <radialGradient id="cosmos" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#101a32"/>
+      <stop offset="55%" stop-color="#070b16"/>
+      <stop offset="100%" stop-color="#020308"/>
+    </radialGradient>
+    <radialGradient id="nebula" cx="46%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#ecc478" stop-opacity="0.34"/>
+      <stop offset="32%" stop-color="#6851a6" stop-opacity="0.32"/>
+      <stop offset="68%" stop-color="#233f78" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#020308" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="disk" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#63d9e8" stop-opacity="0.1"/>
+      <stop offset="28%" stop-color="#63d9e8" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#ecc478"/>
+      <stop offset="76%" stop-color="#6851a6" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#6851a6" stop-opacity="0.08"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <rect width="640" height="400" fill="url(#cosmos)"/>
+  <rect width="640" height="400" fill="url(#nebula)"/>
+
+  <!-- Starfield -->
+  <g fill="#f4f6ff">
+    <circle cx="94" cy="84" r="1.2" opacity="0.7"/>
+    <circle cx="164" cy="148" r="1" opacity="0.45"/>
+    <circle cx="124" cy="288" r="1.4" opacity="0.65"/>
+    <circle cx="218" cy="76" r="1" opacity="0.5"/>
+    <circle cx="486" cy="96" r="1.5" opacity="0.8"/>
+    <circle cx="548" cy="164" r="1" opacity="0.4"/>
+    <circle cx="516" cy="280" r="1.2" opacity="0.65"/>
+    <circle cx="428" cy="310" r="1" opacity="0.45"/>
+    <circle cx="256" cy="318" r="1.1" opacity="0.5"/>
+    <circle cx="584" cy="72" r="1.1" opacity="0.6"/>
+  </g>
+
+  <!-- Gravitational accretion ring -->
+  <g transform="translate(320 200) rotate(-14)">
+    <ellipse rx="188" ry="42" fill="none" stroke="url(#disk)" stroke-width="18" opacity="0.32" filter="url(#glow)"/>
+    <ellipse rx="164" ry="30" fill="none" stroke="url(#disk)" stroke-width="2.5"/>
+    <ellipse rx="126" ry="20" fill="none" stroke="#f4f6ff" stroke-opacity="0.35" stroke-width="0.9"/>
+    <!-- Event horizon core -->
+    <circle r="48" fill="#020308" stroke="#ecc478" stroke-opacity="0.85" stroke-width="1.6"/>
+    <!-- Front accretion arc -->
+    <path d="M-164 0 A164 30 0 0 0 164 0" fill="none" stroke="url(#disk)" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Thin orbital measurement ring -->
+  <circle cx="320" cy="200" r="118" fill="none" stroke="#b8c2d4" stroke-opacity="0.16" stroke-width="0.8" stroke-dasharray="2 7"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2.2" fill="#9aa8bf">
+    <text x="28" y="34" fill="#f4f6ff" opacity="0.9">09 / SINGULARITY</text>
+    <text x="612" y="34" text-anchor="end">→ INFINITY</text>
+    <text x="28" y="370" fill="#63d9e8" opacity="0.88">ASTROPHYSICS ARCHIVE</text>
+    <text x="612" y="370" text-anchor="end">#ECC478</text>
+  </g>
+</svg>

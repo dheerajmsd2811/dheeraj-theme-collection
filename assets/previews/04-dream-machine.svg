@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="48%" r="72%">
+      <stop offset="0%" stop-color="#171b23"/>
+      <stop offset="55%" stop-color="#0b0d12"/>
+      <stop offset="100%" stop-color="#050609"/>
+    </radialGradient>
+    <radialGradient id="iris" cx="46%" cy="44%" r="52%">
+      <stop offset="0%" stop-color="#60dce8" stop-opacity="0.48"/>
+      <stop offset="38%" stop-color="#497fff" stop-opacity="0.32"/>
+      <stop offset="72%" stop-color="#8177ca" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#050609" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d5b88c"/>
+      <stop offset="45%" stop-color="#f4f6fa"/>
+      <stop offset="100%" stop-color="#497fff"/>
+    </linearGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <circle cx="320" cy="198" r="148" fill="url(#iris)" filter="url(#blur)"/>
+
+  <!-- Optical machined aperture rings -->
+  <g transform="translate(320 198)" fill="none">
+    <circle r="126" stroke="#b7c0cc" stroke-opacity="0.16" stroke-width="1"/>
+    <circle r="102" stroke="url(#ring)" stroke-opacity="0.72" stroke-width="1.5"/>
+    <circle r="76" stroke="#8177ca" stroke-opacity="0.48" stroke-width="1.1" stroke-dasharray="14 6"/>
+    <circle r="50" stroke="#f4f6fa" stroke-opacity="0.35" stroke-width="0.9"/>
+
+    <!-- Precision four-point spark -->
+    <path d="M0 -64 C8 -16 16 -8 64 0 C16 8 8 16 0 64 C-8 16 -16 8 -64 0 C-16 -8 -8 -16 0 -64 Z" fill="#f4f6fa" fill-opacity="0.9"/>
+    <circle r="11" fill="#050609" stroke="#60dce8" stroke-width="1.4"/>
+    <circle r="3.2" fill="#d5b88c"/>
+  </g>
+
+  <!-- Minimal hairline framing ticks -->
+  <g stroke="#b7c0cc" stroke-opacity="0.24" stroke-width="1">
+    <line x1="80" y1="198" x2="156" y2="198"/>
+    <line x1="484" y1="198" x2="560" y2="198"/>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2.2" fill="#b7c0cc">
+    <text x="28" y="34" fill="#f4f6fa" opacity="0.88">04 / ENGINE</text>
+    <text x="612" y="34" text-anchor="end">OPTICAL SYSTEM</text>
+    <text x="28" y="370" fill="#d5b88c" opacity="0.88">THE DREAM MACHINE</text>
+    <text x="612" y="370" text-anchor="end">#8177CA</text>
+  </g>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#062b45"/>
+      <stop offset="48%" stop-color="#041b2d"/>
+      <stop offset="100%" stop-color="#020912"/>
+    </linearGradient>
+    <radialGradient id="bio" cx="52%" cy="44%" r="48%">
+      <stop offset="0%" stop-color="#38ddf2" stop-opacity="0.42"/>
+      <stop offset="45%" stop-color="#075985" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#020912" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="topBeam" cx="50%" cy="-10%" r="58%">
+      <stop offset="0%" stop-color="#a5e8f5" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#041b2d" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <rect width="640" height="400" fill="url(#topBeam)"/>
+  <rect width="640" height="400" fill="url(#bio)"/>
+
+  <!-- Waterline caustic beams -->
+  <g opacity="0.11" stroke="#a5e8f5" stroke-width="1">
+    <path d="M210 -10 L310 410"/>
+    <path d="M320 -10 L350 410"/>
+    <path d="M440 -10 L395 410"/>
+    <line x1="0" y1="68" x2="640" y2="68" stroke-opacity="0.5"/>
+  </g>
+
+  <!-- Bathymetric sonar contours -->
+  <g fill="none" stroke="#38ddf2">
+    <circle cx="332" cy="196" r="158" stroke-opacity="0.1" stroke-width="1"/>
+    <circle cx="332" cy="196" r="118" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="332" cy="196" r="80" stroke-opacity="0.32" stroke-width="1.2"/>
+    <circle cx="332" cy="196" r="44" stroke-opacity="0.65" stroke-width="1.3"/>
+  </g>
+
+  <!-- Layered abyssal wave ridges -->
+  <path d="M0 282 Q120 250 250 278 T520 268 T640 284 L640 400 L0 400 Z" fill="#041b2d" fill-opacity="0.72"/>
+  <path d="M0 318 Q160 286 330 322 T640 304 L640 400 L0 400 Z" fill="#020912" fill-opacity="0.9"/>
+  <path d="M0 282 Q120 250 250 278 T520 268 T640 284" fill="none" stroke="#38ddf2" stroke-opacity="0.28" stroke-width="1"/>
+
+  <!-- Bioluminescent core -->
+  <circle cx="332" cy="196" r="11" fill="#38ddf2" filter="url(#glow)"/>
+  <circle cx="332" cy="196" r="4.5" fill="#f2fafc"/>
+
+  <!-- Drifting bioluminescent particles -->
+  <g fill="#9fe3d1">
+    <circle cx="148" cy="134" r="2" opacity="0.65"/>
+    <circle cx="512" cy="112" r="1.5" opacity="0.5"/>
+    <circle cx="486" cy="238" r="2.2" opacity="0.7"/>
+    <circle cx="182" cy="252" r="1.6" opacity="0.45"/>
+    <circle cx="248" cy="96" r="1.3" opacity="0.6"/>
+    <circle cx="412" cy="152" r="1.8" opacity="0.8"/>
+    <circle cx="290" cy="290" r="1.4" opacity="0.55"/>
+  </g>
+
+  <!-- Editorial specimen chrome -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2.2" fill="#a5e8f5">
+    <text x="28" y="34" opacity="0.85">01 / ABYSS</text>
+    <text x="612" y="34" text-anchor="end" opacity="0.55">-4,200 M</text>
+    <text x="28" y="370" opacity="0.6">BIOLUMINESCENT DEPTH</text>
+    <text x="612" y="370" text-anchor="end" opacity="0.55">#38DDF2</text>
+  </g>
+</svg>

@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DHEERAJ. — A Collection of Digital Worlds</title>
+    <meta
+      name="description"
+      content="An editorial collection of 16 portfolio themes designed and developed by Dheeraj Kumar."
+    />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Full-bleed atmospheric room layer -->
+    <div class="room-backdrop" aria-hidden="true">
+      <div class="room-glow-primary"></div>
+      <div class="room-glow-secondary"></div>
+      <div class="room-ghost-num" id="ghostNum">01</div>
+      <div class="room-grid"></div>
+      <div class="room-grain"></div>
+    </div>
+
+    <!-- Side-aware frameless gallery projection (Desktop fine-pointer hover) -->
+    <div class="projection" id="projection" aria-hidden="true">
+      <div class="projection-frame">
+        <div class="projection-reticle">
+          <span class="r-tl"></span><span class="r-tr"></span>
+          <span class="r-bl"></span><span class="r-br"></span>
+        </div>
+        <div class="projection-media">
+          <img class="proj-img is-active" id="projImgA" src="./assets/previews/01-abyss.svg" alt="" width="640" height="400" />
+          <img class="proj-img" id="projImgB" src="./assets/previews/01-abyss.svg" alt="" width="640" height="400" />
+        </div>
+        <div class="projection-bar">
+          <span class="proj-index" id="projIndex">01 / 16</span>
+          <span class="proj-palette" id="projPalette">
+            <i style="background:#020912"></i>
+            <i style="background:#075985"></i>
+            <i style="background:#38ddf2"></i>
+          </span>
+          <span class="proj-cat" id="projCat">Deep Ocean</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="page-shell">
+      <!-- 1. HEADER -->
+      <header class="site-header">
+        <div class="header-row">
+          <h1 class="wordmark">DHEERAJ<span class="wordmark-dot" aria-hidden="true">.</span></h1>
+          <div class="header-meta">
+            <p class="subtitle">A COLLECTION OF DIGITAL WORLDS</p>
+            <div class="counter-wrap">
+              <span class="counter-live" id="headerLiveIndex" aria-hidden="true">01</span>
+              <span class="counter-sep" aria-hidden="true">/</span>
+              <span class="project-counter">16 PROJECTS</span>
+            </div>
+          </div>
+        </div>
+        <div class="header-rule" aria-hidden="true">
+          <span class="header-rule-accent"></span>
+        </div>
+      </header>
+
+      <!-- 2. FULL-WIDTH EDITORIAL PORTFOLIO LISTING -->
+      <main class="listing-main" aria-label="Portfolio themes">
+        <ol class="portfolio-list" id="portfolioList">
+          <!-- 01 -->
+          <li
+            class="portfolio-item align-left"
+            style="--accent:#38ddf2; --accent-2:#075985; --ambient:rgba(56,221,242,0.20); --ambient-2:rgba(7,89,133,0.26); --band:rgba(6,43,69,0.52); --indent:0%;"
+            data-preview="./assets/previews/01-abyss.svg"
+            data-title="Abyss Theme"
+            data-index="01"
+            data-category="Deep Ocean"
+            data-palette="#020912,#075985,#38ddf2"
+            data-side="right"
+          >
+            <a class="portfolio-row type-grotesk" href="https://dheeraj-abyss-theme.vercel.app" target="_blank" rel="noopener noreferrer">
+              <span class="row-num">
+                <i class="row-bar" aria-hidden="true"></i>
+                <span class="row-index">01</span>
+              </span>
+              <span class="row-thumb" aria-hidden="true"><img src="./assets/previews/01-abyss.svg" alt="" width="72" height="45" loading="lazy" /></span>
+              <span class="row-title-zone">
+                <span class="row-title">Abyss <span class="title-ghost">Theme</span></span>
+              </span>
+              <span class="row-tail">
+                <span class="row-category">Deep Ocean</span>
+                <span class="row-arrow" aria-hidden="true">↗</span>
+              </span>
+            </a>
+          </li>
+
+          <!-- 02 -->
+          <li
+            class="portfolio-item align-indent"
+            style="--accent:#54d9e8; --accent-2:#4285ff; --ambient:rgba(66,133,255,0.22); --ambient-2:rgba(84,217,232,0.16); --band:rgba(11,18,32,0.62); --indent:6%;"
+            data-preview="./assets/previews/02-architecture-of-ideas.svg"
+            data-title="Architecture of Ideas Theme"
+            data-index="02"
+            data-category="System Concept"
+            data-palette="#080b12,#4285ff,#54d9e8"
+            data-side="right"
+          >
+            <a class="portfolio-row type-grotesk-upper" href="https://dheeraj-idea-architecture-theme.vercel.app" target="_blank" rel="noopener noreferrer">
+              <span class="row-num">
+                <i class="row-bar" aria-hidden="true"></i>
+                <span class="row-index">02</span>
+              </span>
+              <span class="row-thumb" aria-hidden="true"><img src="./assets/previews/02-architecture-of-ideas.svg" alt="" width="72" height="45" loading="lazy" /></span>
+              <span class="row-title-zone">
+                <span class="row-title">Architecture of Ideas <span class="title-ghost">Theme</span></span>
+              </span>
+              <span class="row-tail">
+                <span class="row-category">System Concept</span>
+                <span class="row-arrow" aria-hidden="true">↗</span>
+              </span>
+            </a>
+          </li>
+
+          <!-- 03 -->
+          <li
+            class="portfolio-item align-mid"
+            style="--accent:#ffb45b; --accent-2:#438aff; --ambient:rgba(255,180,91,0.20); --ambient-2:rgba(67,138,255,0.18); --band:rgba(27,38,51,0.58); --indent:12%;"
+            data-preview="./assets/previews/03-city-of-whats-next.svg"
+            data-title="City of What's Next Theme"
+            data-index="03"
+            data-category="Future Metropolis"
+            data-palette="#070a10,#438aff,#ffb45b"
+            data-side="left"
+          >
+            <a class="portfolio-row type-condensed" href="https://dheeraj-city-of-whats-next-theme.vercel.app" target="_blank" rel="noopener noreferrer">
+              <span class="row-num">
+                <i class="row-bar" aria-hidden="true"></i>
+                <span class="row-index">03</span>
+              </span>
+              <span class="row-thumb" aria-hidden="true"><img src="./assets/previews/03-city-of-whats-next.svg" alt="" width="72" height="45" loading="lazy" /></span>
+              <span class="row-title-zone">
+                <span class="row-title">City of What's Next <span class="title-ghost">Theme</span></span>
+              </span>
+              <span class="row-tail">
+                <span class="row-category">Future Metropolis</span>
+                <span class="row-arrow" aria-hidden="true">↗</span>
+              </span>
+            </a>
+          </li>
+
+          <!-- 04 -->
+          <li
+            class="portfolio-item align-left"
+            style="--accent:#9b92f0; --accent-2:#d5b88c; --ambient:rgba(129,119,202,0.24); --ambient-2:rgba(96,220,232,0.14); --band:rgba(23,27,35,0.62); --indent:2%;"
+            data-preview="./assets/previews/04-dream-machine.svg"
+            data-title="Dream Machine Theme"
+            data-index="04"
+            data-category="Product Narrative"
+            data-palette="#050609,#8177ca,#d5b88c"
+            data-side="right"
+          >
+            <a class="portfolio-row type-grotesk" href="https://dheeraj-dream-machine-theme.vercel.app" target="_blank" rel="noopener noreferrer">
+              <span class="row-num">
+                <i class="row-bar" aria-hidden="true"></i>
+                <span class="row-index">04</span>
+              </span>
+              <span class="row-thumb" aria-hidden="true"><img src="./assets/previews/04-dream-machine.svg" alt="" width="72" height="45" loading="lazy" /></span>
+              <span class="row-title-zone">
+                <span class="row-title">Dream Machine <span class="title-ghost">Theme</span></span>
+              </span>
+              <span class="row-tail">
+                <span class="row-category">Product Narrative</span>
+                <span class="row-arrow" aria-hidden="true">↗</span>
+              </span>
+            </a>
+          </li>
+
+          <!-- 05 -->
+          <li
+            class="portfolio-item align-deep"
+            style="--accent:#f59e0b; --accent-2:#38bdf8; --ambient:rgba(245,158,11,0.22); --ambient-2:rgba(56,189,248,0.16); --band:rgba(7,24,43,0.66); --indent:18%;"
+            data-preview="./assets/previews/05-one-piece.svg"
+            data-title="One Piece Theme"
+            data-index="05"
+            data-category="Nautical Voyage"
+            data-palette="#07182b,#38bdf8,#f59e0b"
+            data-side="left"
+          >
+            <a class="portfolio-row type-serif-italic" href="https://dheeraj-one-piece-theme.vercel.app" target="_blank" rel="noopener noreferrer">
+              <span class="row-num">
+                <i class="row-bar" aria-hidden="true"></i>
+                <span class="row-index">05</span>
+              </span>
+              <span class="row-thumb" aria-hidden="true"><img src="./assets/previews/05-one-piece.svg" alt="" width="72" height="45" loading="lazy" /></span>
+              <span class="row-title-zone">
+                <span class="row-title">One Piece <span class="title-ghost">Theme</span></span>
+              </span>
+              <span class="row-tail">
+                <span class="row-category">Nautical Voyage</span>
+                <span class="row-arrow" aria-hidden="true">↗</span>
+              </span>
+            </a>
+          </li>
+
+          <!-- 06 -->
+          <li
+            class="portfolio-item align-left"
+            style="--accent:#ff8000; --accent-2:#ff9924; --ambient:rgba(255,128,0,0.24); --ambient-2:rgba(191,195,200,0.10); --band:rgba(27,29,33,0.72); --indent:0%;"
+            data-preview="./assets/previews/06-formula1.svg"
+            data-title="Formula1 Theme"
+            data-index="06"
+            data-category="Motorsport"
+            data-palette="#101114,#bfc3c8,#ff8000"
+            data-side="right"
+          >
+            <a class="portfolio-row type-condensed-italic" href="https://dheeraj-f1-theme.vercel.app" target="_blank" rel="noopener noreferrer">
+              <span class="row-num">
+                <i class="row-bar" aria-hidden="true"></i>
+                <span class="row-index">06</span>
+              </span>
+              <span class="row-thumb" aria-hidden="true"><img src="./assets/previews/06-formula1.svg" alt="" width="72" height="45" loading="lazy" /></span>
+              <span class="row-title-zone">
+                <span class="row-title">Formula1 <span class="title-ghost">Theme</span></span>
+              </span>
+              <span class="row-tail">
+                <span class="row-category">Motorsport</span>
+                <span class="row-arrow" aria-hidden="true">↗</span>
+              </span>
+            </a>
+          </li>
+
+          <!-- 07 -->
+          <li
+            class="portfolio-item align-indent"
+            style="--accent:#d2ff00; --accent-2:#a9c738; --ambient:rgba(210,255,0,0.18); --ambient-2:rgba(40,43,32,0.34); --band:rgba(40,43,32,0.68); --indent:9%;"
+            data-preview="./assets/previews/07-lando.svg"
+            data-title="Lando Theme"
+            data-index="07"
+            data-category="Driver Monograph"
+            data-palette="#282b20,#d2ff00,#f5f5f0"
+            data-side="right"
+          >
+            <a class="portfolio-row type-grotesk" href="https://dheeraj-lando-theme.vercel.app" target="_blank" rel="noopener noreferrer">
+              <span class="row-num">
+                <i class="row-bar" aria-hidden="true"></i>
+                <span class="row-index">07</span>
+              </span>
+              <span class="row-thumb" aria-hidden="true"><img src="./assets/previews/07-lando.svg" alt="" width="72" height="45" loading="lazy" /></span>
+              <span class="row-title-zone">
+                <span class="row-title">Lando <span class="title-ghost">Theme</span></span>
+              </span>
+              <span class="row-tail">
+                <span class="row-category">Driver Monograph</span>
+                <span class="row-arrow" aria-hidden="true">↗</span>
+              </span>
+            </a>
+          </li>
+
+          <!-- 08 -->
+          <li
+            class="portfolio-item align-deep"
+            style="--accent:#7288ff; --accent-2:#f7f6f2; --ambient:rgba(52,75,219,0.28); --ambient-2:rgba(247,246,242,0.08); --band:rgba(28,36,78,0.48); --indent:22%;"
+            data-preview="./assets/previews/08-editorial.svg"
+            data-title="Editorial Theme"
+            data-index="08"
+            data-category="Print Minimalism"
+            data-palette="#f7f6f2,#171717,#344bdb"
+            data-side="left"
+          >
+            <a class="portfolio-row type-serif" href="https://dheeraj-editorial-theme.vercel.app" target="_blank" rel="noopener noreferrer">
+              <span class="row-num">
+                <i class="row-bar" aria-hidden="true"></i>
+                <span class="row-index">08</span>
+              </span>
+              <span class="row-thumb" aria-hidden="true"><img src="./assets/previews/08-editorial.svg" alt="" width="72" height="45" loading="lazy" /></span>
+              <span class="row-title-zone">
+                <span class="row-title">Editorial <span class="title-ghost">Theme</span></span>
+              </span>
+              <span class="row-tail">
+                <span class="row-category">Print Minimalism</span>
+                <span class="row-arrow" aria-hidden="true">↗</span>
+              </span>
+            </a>
+          </li>
+
+          <!-- 09 -->
+          <li
+            class="portfolio-item align-left"
+            style="--accent:#ecc478; --accent-2:#6851a6; --ambient:rgba(104,81,166,0.28); --ambient-2:rgba(236,196,120,0.16); --band:rgba(16,26,50,0.62); --indent:3%;"
+            data-preview="./assets/previews/09-astrophysics.svg"
+            data-title="Astrophysics Theme"
+            data-index="09"
+            data-category="Cosmic Study"
+            data-palette="#020308,#6851a6,#ecc478"
+            data-side="right"
+          >
+            <a class="portfolio-row type-serif" href="https://dheeraj-astronomy-theme.vercel.app" target="_blank" rel="noopener noreferrer">
+              <span class="row-num">
+                <i class="row-bar" aria-hidden="true"></i>
+                <span class="row-index">09</span>
+              </span>
+              <span class="row-thumb" aria-hidden="true"><img src="./assets/previews/09-astrophysics.svg" alt="" width="72" height="45" loading="lazy" /></span>
+              <span class="row-title-zone">
+                <span class="row-title">Astrophysics <span class="title-ghost">Theme</span></span>
+              </span>
+              <span class="row-tail">
+                <span class="row-category">Cosmic Study</span>
+                <span class="row-arrow" aria-hidden="true">↗</span>
+              </span>
+            </a>
+          </li>
+
+          <!-- 10 -->
+          <li
+            class="portfolio-item align-mid"
+            style="--accent:#fc3d21; --accent-2:#8ccbff; --ambient:rgba(252,61,33,0.22); --ambient-2:rgba(140,203,255,0.15); --band:rgba(10,18,36,0.66); --indent:13%;"
+            data-preview="./assets/previews/10-space-program.svg"
+            data-title="Space Program Theme"
+            data-index="10"
+            data-category="Orbital Mission"
+            data-palette="#0a1224,#8ccbff,#fc3d21"
+            data-side="left"
+          >
+            <a class="portfolio-row type-condensed" href="https://dheeraj-space-theme.vercel.app" target="_blank" rel="noopener noreferrer">
+              <span class="row-num">
+                <i class="row-bar" aria-hidden="true"></i>
+                <span class="row-index">10</span>
+              </span>
+              <span class="row-thumb" aria-hidden="true"><img src="./assets/previews/10-space-program.svg" alt="" width="72" height="45" loading="lazy" /></span>
+              <span class="row-title-zone">
+                <span class="row-title">Space Program <span class="title-ghost">Theme</span></span>
+              </span>
+              <span class="row-tail">
+                <span class="row-category">Orbital Mission</span>
+                <span class="row-arrow" aria-hidden="true">↗</span>
+              </span>
+            </a>
+          </li>
+
+          <!-- 11 -->
+          <li
+            class="portfolio-item align-indent"
+            style="--accent:#a9a1f5; --accent-2:#78c9c4; --ambient:rgba(169,161,245,0.22); --ambient-2:rgba(120,201,196,0.16); --band:rgba(34,38,54,0.52); --indent:7%;"
+            data-preview="./assets/previews/11-spatial.svg"
+            data-title="Spatial Theme"
+            data-index="11"
+            data-category="Spatial UI"
+            data-palette="#f7f7f5,#3a7bfa,#a9a1f5"
+            data-side="right"
+          >
+            <a class="portfolio-row type-grotesk-light" href="https://dheeraj-spatial-theme.vercel.app" target="_blank" rel="noopener noreferrer">
+              <span class="row-num">
+                <i class="row-bar" aria-hidden="true"></i>
+                <span class="row-index">11</span>
+              </span>
+              <span class="row-thumb" aria-hidden="true"><img src="./assets/previews/11-spatial.svg" alt="" width="72" height="45" loading="lazy" /></span>
+              <span class="row-title-zone">
+                <span class="row-title">Spatial <span class="title-ghost">Theme</span></span>
+              </span>
+              <span class="row-tail">
+                <span class="row-category">Spatial UI</span>
+                <span class="row-arrow" aria-hidden="true">↗</span>
+              </span>
+            </a>
+          </li>
+
+          <!-- 12 -->
+          <li
+            class="portfolio-item align-left"
+            style="--accent:#f2a65a; --accent-2:#2ec4b6; --ambient:rgba(242,166,90,0.20); --ambient-2:rgba(46,196,182,0.14); --band:rgba(43,22,59,0.62); --indent:1%;"
+            data-preview="./assets/previews/12-tale-that-escaped.svg"
+            data-title="The Tale That Escaped Theme"
+            data-index="12"
+            data-category="Interactive Fiction"
+            data-palette="#1b0d26,#2ec4b6,#f2a65a"
+            data-side="right"
+          >
+            <a class="portfolio-row type-serif-italic" href="https://dheeraj-escape-tale-theme.vercel.app" target="_blank" rel="noopener noreferrer">
+              <span class="row-num">
+                <i class="row-bar" aria-hidden="true"></i>
+                <span class="row-index">12</span>
+              </span>
+              <span class="row-thumb" aria-hidden="true"><img src="./assets/previews/12-tale-that-escaped.svg" alt="" width="72" height="45" loading="lazy" /></span>
+              <span class="row-title-zone">
+                <span class="row-title">The Tale That Escaped <span class="title-ghost">Theme</span></span>
+              </span>
+              <span class="row-tail">
+                <span class="row-category">Interactive Fiction</span>
+                <span class="row-arrow" aria-hidden="true">↗</span>
+              </span>
+            </a>
+          </li>
+
+          <!-- 13 -->
+          <li
+            class="portfolio-item align-mid"
+            style="--accent:#54dceb; --accent-2:#8b7cff; --ambient:rgba(84,220,235,0.20); --ambient-2:rgba(139,124,255,0.18); --band:rgba(17,25,37,0.62); --indent:11%;"
+            data-preview="./assets/previews/13-infinite-current.svg"
+            data-title="The Infinite Current Theme"
+            data-index="13"
+            data-category="Kinetic Stream"
+            data-palette="#05070b,#8b7cff,#54dceb"
+            data-side="left"
+          >
+            <a class="portfolio-row type-grotesk-compact" href="https://dheeraj-infinite-current-theme.vercel.app" target="_blank" rel="noopener noreferrer">
+              <span class="row-num">
+                <i class="row-bar" aria-hidden="true"></i>
+                <span class="row-index">13</span>
+              </span>
+              <span class="row-thumb" aria-hidden="true"><img src="./assets/previews/13-infinite-current.svg" alt="" width="72" height="45" loading="lazy" /></span>
+              <span class="row-title-zone">
+                <span class="row-title">The Infinite Current <span class="title-ghost">Theme</span></span>
+              </span>
+              <span class="row-tail">
+                <span class="row-category">Kinetic Stream</span>
+                <span class="row-arrow" aria-hidden="true">↗</span>
+              </span>
+            </a>
+          </li>
+
+          <!-- 14 -->
+          <li
+            class="portfolio-item align-deep"
+            style="--accent:#dfbe78; --accent-2:#7a2b4b; --ambient:rgba(199,164,91,0.22); --ambient-2:rgba(122,43,75,0.24); --band:rgba(22,29,51,0.68); --indent:16%;"
+            data-preview="./assets/previews/14-harry-potter.svg"
+            data-title="Harry Potter Theme"
+            data-index="14"
+            data-category="Wizarding World"
+            data-palette="#101525,#541c32,#dfbe78"
+            data-side="left"
+          >
+            <a class="portfolio-row type-serif" href="https://dheeraj-harry-potter-theme.vercel.app" target="_blank" rel="noopener noreferrer">
+              <span class="row-num">
+                <i class="row-bar" aria-hidden="true"></i>
+                <span class="row-index">14</span>
+              </span>
+              <span class="row-thumb" aria-hidden="true"><img src="./assets/previews/14-harry-potter.svg" alt="" width="72" height="45" loading="lazy" /></span>
+              <span class="row-title-zone">
+                <span class="row-title">Harry Potter <span class="title-ghost">Theme</span></span>
+              </span>
+              <span class="row-tail">
+                <span class="row-category">Wizarding World</span>
+                <span class="row-arrow" aria-hidden="true">↗</span>
+              </span>
+            </a>
+          </li>
+
+          <!-- 15 -->
+          <li
+            class="portfolio-item align-left"
+            style="--accent:#ffab58; --accent-2:#9d72ff; --ambient:rgba(157,114,255,0.24); --ambient-2:rgba(255,171,88,0.16); --band:rgba(13,18,31,0.66); --indent:0%;"
+            data-preview="./assets/previews/15-forgotten-world.svg"
+            data-title="The World That Forgot Itself Theme"
+            data-index="15"
+            data-category="Memory Atlas"
+            data-palette="#05070d,#9d72ff,#ffab58"
+            data-side="right"
+          >
+            <a class="portfolio-row type-serif-italic-sm" href="https://dheeraj-forgotten-world-theme.vercel.app" target="_blank" rel="noopener noreferrer">
+              <span class="row-num">
+                <i class="row-bar" aria-hidden="true"></i>
+                <span class="row-index">15</span>
+              </span>
+              <span class="row-thumb" aria-hidden="true"><img src="./assets/previews/15-forgotten-world.svg" alt="" width="72" height="45" loading="lazy" /></span>
+              <span class="row-title-zone">
+                <span class="row-title">The World That Forgot Itself <span class="title-ghost">Theme</span></span>
+              </span>
+              <span class="row-tail">
+                <span class="row-category">Memory Atlas</span>
+                <span class="row-arrow" aria-hidden="true">↗</span>
+              </span>
+            </a>
+          </li>
+
+          <!-- 16 -->
+          <li
+            class="portfolio-item align-indent"
+            style="--accent:#ff5400; --accent-2:#fae3e2; --ambient:rgba(255,84,0,0.22); --ambient-2:rgba(250,227,226,0.08); --band:rgba(56,20,8,0.58); --indent:5%;"
+            data-preview="./assets/previews/16-basic.svg"
+            data-title="Basic Portfolio Theme"
+            data-index="16"
+            data-category="Foundation"
+            data-palette="#fae3e2,#000000,#ff5400"
+            data-side="right"
+          >
+            <a class="portfolio-row type-condensed" href="https://dheeraj-basic-theme.vercel.app" target="_blank" rel="noopener noreferrer">
+              <span class="row-num">
+                <i class="row-bar" aria-hidden="true"></i>
+                <span class="row-index">16</span>
+              </span>
+              <span class="row-thumb" aria-hidden="true"><img src="./assets/previews/16-basic.svg" alt="" width="72" height="45" loading="lazy" /></span>
+              <span class="row-title-zone">
+                <span class="row-title">Basic Portfolio <span class="title-ghost">Theme</span></span>
+              </span>
+              <span class="row-tail">
+                <span class="row-category">Foundation</span>
+                <span class="row-arrow" aria-hidden="true">↗</span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </main>
+
+      <!-- 3. FOOTER (with minimal 16-world color spectrum hairline) -->
+      <footer class="site-footer">
+        <div class="spectrum-bar" id="spectrumBar" aria-hidden="true"></div>
+        <div class="footer-row">
+          <p class="footer-credit">DESIGNED &amp; DEVELOPED BY DHEERAJ KUMAR</p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

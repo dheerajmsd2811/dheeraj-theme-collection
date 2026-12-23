@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0e15"/>
+      <stop offset="60%" stop-color="#05070b"/>
+      <stop offset="100%" stop-color="#111925"/>
+    </linearGradient>
+    <linearGradient id="flow1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#438bff" stop-opacity="0.1"/>
+      <stop offset="30%" stop-color="#54dceb"/>
+      <stop offset="65%" stop-color="#8b7cff"/>
+      <stop offset="100%" stop-color="#f5b963" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="flow2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b7cff" stop-opacity="0.1"/>
+      <stop offset="45%" stop-color="#438bff"/>
+      <stop offset="100%" stop-color="#54dceb" stop-opacity="0.2"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-40%" width="120%" height="180%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+
+  <!-- Ambient energy current glow -->
+  <path d="M-20 226 C120 112 240 296 360 184 C470 84 550 232 660 156" fill="none" stroke="url(#flow1)" stroke-width="18" opacity="0.26" filter="url(#glow)"/>
+
+  <!-- Layered sinusoidal kinetic streams -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M-20 226 C120 112 240 296 360 184 C470 84 550 232 660 156" stroke="url(#flow1)" stroke-width="2.6"/>
+    <path d="M-20 202 C120 88 240 272 360 160 C470 60 550 208 660 132" stroke="url(#flow2)" stroke-width="1.6" opacity="0.72"/>
+    <path d="M-20 250 C120 136 240 320 360 208 C470 108 550 256 660 180" stroke="#54dceb" stroke-width="1.2" opacity="0.38"/>
+    <path d="M-20 274 C120 160 240 344 360 232 C470 132 550 280 660 204" stroke="#8b7cff" stroke-width="1" opacity="0.24"/>
+  </g>
+
+  <!-- Node pulses along current -->
+  <circle cx="176" cy="204" r="4" fill="#54dceb"/>
+  <circle cx="360" cy="184" r="5.5" fill="#f3f7fc" stroke="#8b7cff" stroke-width="2.5"/>
+  <circle cx="516" cy="166" r="4" fill="#f5b963"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2.2" fill="#8d9aaa">
+    <text x="28" y="34" fill="#f3f7fc" opacity="0.9">13 / CURRENT</text>
+    <text x="612" y="34" text-anchor="end">CONTINUOUS</text>
+    <text x="28" y="370" fill="#54dceb">THE INFINITE CURRENT</text>
+    <text x="612" y="370" text-anchor="end">#54DCEB</text>
+  </g>
+</svg>

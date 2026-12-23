@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <rect width="640" height="400" fill="#f7f6f2"/>
+
+  <!-- Subtle Swiss print column guides -->
+  <g stroke="#e5e3de" stroke-width="1">
+    <line x1="28" y1="54" x2="612" y2="54"/>
+    <line x1="28" y1="344" x2="612" y2="344"/>
+    <line x1="220" y1="54" x2="220" y2="344" stroke-dasharray="3 4"/>
+    <line x1="428" y1="54" x2="428" y2="344" stroke-dasharray="3 4"/>
+  </g>
+
+  <!-- Large editorial typographic specimen -->
+  <text x="36" y="182" font-family="Georgia, 'Times New Roman', serif" font-size="148" font-weight="700" letter-spacing="-6" fill="#171717">Aa</text>
+
+  <!-- Cobalt editorial accent block -->
+  <rect x="446" y="88" width="144" height="196" fill="#344bdb"/>
+  <circle cx="518" cy="186" r="34" fill="#f7f6f2" fill-opacity="0.16"/>
+  <circle cx="518" cy="186" r="10" fill="#f7f6f2"/>
+
+  <!-- Simulated clean editorial layout lines -->
+  <g fill="#171717">
+    <rect x="242" y="96" width="146" height="9" rx="1"/>
+    <rect x="242" y="118" width="112" height="9" rx="1" opacity="0.22"/>
+    <rect x="242" y="148" width="160" height="4" rx="1" opacity="0.32"/>
+    <rect x="242" y="160" width="148" height="4" rx="1" opacity="0.24"/>
+    <rect x="242" y="172" width="132" height="4" rx="1" opacity="0.24"/>
+    <rect x="242" y="184" width="154" height="4" rx="1" opacity="0.18"/>
+  </g>
+
+  <!-- Status dot + hairline block -->
+  <circle cx="248" cy="242" r="5" fill="#1f8a4d"/>
+  <rect x="262" y="239" width="88" height="6" rx="1" fill="#5c5c58" opacity="0.4"/>
+  <line x1="36" y1="242" x2="196" y2="242" stroke="#171717" stroke-width="1.5"/>
+  <rect x="36" y="260" width="128" height="4" rx="1" fill="#5c5c58" opacity="0.38"/>
+  <rect x="36" y="272" width="94" height="4" rx="1" fill="#5c5c58" opacity="0.22"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2.2" fill="#5c5c58">
+    <text x="28" y="34" fill="#171717">08 / EDITORIAL</text>
+    <text x="612" y="34" text-anchor="end">SWISS GRID</text>
+    <text x="28" y="370" fill="#344bdb">PRINT MINIMALISM</text>
+    <text x="612" y="370" text-anchor="end">#344BDB</text>
+  </g>
+</svg>

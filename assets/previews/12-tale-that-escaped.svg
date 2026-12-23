@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="plum" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b163b"/>
+      <stop offset="52%" stop-color="#1b0d26"/>
+      <stop offset="100%" stop-color="#09040e"/>
+    </linearGradient>
+    <radialGradient id="lantern" cx="50%" cy="48%" r="46%">
+      <stop offset="0%" stop-color="#f4c368" stop-opacity="0.4"/>
+      <stop offset="48%" stop-color="#f2a65a" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#09040e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#plum)"/>
+  <rect width="640" height="400" fill="url(#lantern)"/>
+
+  <!-- Open storybook silhouette with glowing golden spine -->
+  <g transform="translate(320 218)">
+    <!-- Left page -->
+    <path d="M0 -82 C-58 -98 -126 -86 -170 -62 V74 C-124 52 -58 46 0 68 Z" fill="#fbf3e4" fill-opacity="0.09" stroke="#f4c368" stroke-opacity="0.58" stroke-width="1.4"/>
+    <!-- Right page -->
+    <path d="M0 -82 C58 -98 126 -86 170 -62 V74 C124 52 58 46 0 68 Z" fill="#fbf3e4" fill-opacity="0.12" stroke="#f4c368" stroke-opacity="0.58" stroke-width="1.4"/>
+    <!-- Spine crease -->
+    <line x1="0" y1="-82" x2="0" y2="68" stroke="#f4c368" stroke-width="1.6"/>
+    <!-- Simulated calligraphic lines -->
+    <g stroke="#efe1c6" stroke-opacity="0.34" stroke-width="1.4" stroke-linecap="round">
+      <line x1="-132" y1="-34" x2="-30" y2="-40"/>
+      <line x1="-132" y1="-16" x2="-46" y2="-21"/>
+      <line x1="-132" y1="2" x2="-28" y2="-4"/>
+      <line x1="-132" y1="20" x2="-60" y2="16"/>
+      <line x1="30" y1="-40" x2="132" y2="-34"/>
+      <line x1="30" y1="-22" x2="112" y2="-17"/>
+    </g>
+    <!-- Escaping floating luminous ribbons / sparks -->
+    <path d="M40 -12 C68 -66 118 -86 146 -128" fill="none" stroke="#2ec4b6" stroke-opacity="0.7" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <path d="M22 -24 C4 -88 -54 -116 -96 -138" fill="none" stroke="#ff7b6b" stroke-opacity="0.6" stroke-width="1.4" stroke-dasharray="3 5"/>
+    <circle cx="146" cy="-128" r="5" fill="#2ec4b6"/>
+    <circle cx="-96" cy="-138" r="4" fill="#ff7b6b"/>
+    <circle cx="0" cy="-114" r="6" fill="#f4c368"/>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2.2" fill="#b5a0e8">
+    <text x="28" y="34" fill="#fbf3e4" opacity="0.9">12 / FOLIO</text>
+    <text x="612" y="34" text-anchor="end">CHAPTER I</text>
+    <text x="28" y="370" fill="#f4c368">THE TALE THAT ESCAPED</text>
+    <text x="612" y="370" text-anchor="end">#F2A65A</text>
+  </g>
+</svg>

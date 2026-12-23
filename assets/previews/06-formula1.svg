@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="carbon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b1d21"/>
+      <stop offset="55%" stop-color="#101114"/>
+      <stop offset="100%" stop-color="#0a0b0e"/>
+    </linearGradient>
+    <radialGradient id="papayaGlow" cx="68%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#ff8000" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#101114" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="weave" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#ffffff" fill-opacity="0.02"/>
+      <rect x="4" y="4" width="4" height="4" fill="#ffffff" fill-opacity="0.02"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="400" fill="url(#carbon)"/>
+  <rect width="640" height="400" fill="url(#weave)"/>
+  <rect width="640" height="400" fill="url(#papayaGlow)"/>
+
+  <!-- Kinetic aerodynamic speed slashes -->
+  <g transform="skewX(-18)">
+    <rect x="128" y="0" width="54" height="400" fill="#ff8000" fill-opacity="0.9"/>
+    <rect x="194" y="0" width="12" height="400" fill="#ff9924" fill-opacity="0.55"/>
+    <rect x="218" y="0" width="4" height="400" fill="#ffffff" fill-opacity="0.24"/>
+  </g>
+
+  <!-- Abstract apex telemetry circuit curve -->
+  <g fill="none">
+    <path d="M196 300 C268 300 282 148 390 128 C472 112 520 176 588 112" stroke="#bfc3c8" stroke-opacity="0.25" stroke-width="18" stroke-linecap="round"/>
+    <path d="M196 300 C268 300 282 148 390 128 C472 112 520 176 588 112" stroke="#ff8000" stroke-width="3" stroke-linecap="round"/>
+    <path d="M294 214 C318 172 346 138 390 128" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Apex sector markers -->
+  <circle cx="390" cy="128" r="7" fill="#101114" stroke="#ff8000" stroke-width="2.5"/>
+  <circle cx="516" cy="148" r="4.5" fill="#10b981"/>
+
+  <!-- Big telemetry number -->
+  <text x="588" y="294" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-style="italic" font-size="112" letter-spacing="-5" fill="#ffffff" fill-opacity="0.09">P1</text>
+
+  <!-- Bottom telemetry bar -->
+  <rect x="0" y="326" width="640" height="74" fill="#101114" fill-opacity="0.94"/>
+  <rect x="28" y="326" width="584" height="1" fill="#bfc3c8" fill-opacity="0.22"/>
+  <rect x="28" y="326" width="112" height="2" fill="#ff8000"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2.2" fill="#bfc3c8">
+    <text x="28" y="34" fill="#ffffff" opacity="0.95">06 / GRAND PRIX</text>
+    <text x="612" y="34" text-anchor="end" fill="#ff8000">SECTOR 02</text>
+    <text x="28" y="366" fill="#ff8000">FORMULA 1 TELEMETRY</text>
+    <text x="612" y="366" text-anchor="end">#FF8000</text>
+  </g>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#070a10"/>
+      <stop offset="56%" stop-color="#111720"/>
+      <stop offset="100%" stop-color="#1b2633"/>
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="56%" cy="62%" r="45%">
+      <stop offset="0%" stop-color="#ffb45b" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#438aff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#070a10" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tower" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b2633"/>
+      <stop offset="100%" stop-color="#070a10"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#sky)"/>
+  <rect width="640" height="400" fill="url(#amberGlow)"/>
+
+  <!-- Atmospheric horizon line -->
+  <line x1="0" y1="296" x2="640" y2="296" stroke="#ffb45b" stroke-opacity="0.35" stroke-width="1"/>
+
+  <!-- Brutalist futuristic skyline monoliths -->
+  <g>
+    <rect x="64" y="182" width="56" height="168" fill="#0d131c" stroke="#344354" stroke-width="0.9"/>
+    <rect x="132" y="128" width="68" height="222" fill="url(#tower)" stroke="#344354" stroke-width="0.9"/>
+    <rect x="214" y="198" width="46" height="152" fill="#0c1119" stroke="#344354" stroke-width="0.8"/>
+    <rect x="274" y="74" width="76" height="276" fill="url(#tower)" stroke="#438aff" stroke-opacity="0.45" stroke-width="1"/>
+    <rect x="366" y="114" width="58" height="236" fill="#0f1621" stroke="#344354" stroke-width="0.9"/>
+    <rect x="438" y="158" width="84" height="192" fill="url(#tower)" stroke="#ffb45b" stroke-opacity="0.38" stroke-width="1"/>
+    <rect x="536" y="196" width="52" height="154" fill="#0b1017" stroke="#344354" stroke-width="0.8"/>
+  </g>
+
+  <!-- Vertical light slits / futuristic windows -->
+  <g>
+    <rect x="292" y="96" width="2" height="170" fill="#5cd9e8" opacity="0.72"/>
+    <rect x="312" y="118" width="2" height="130" fill="#438aff" opacity="0.5"/>
+    <rect x="330" y="92" width="2" height="90" fill="#ffb45b" opacity="0.85"/>
+    <rect x="150" y="148" width="32" height="2" fill="#5cd9e8" opacity="0.5"/>
+    <rect x="150" y="168" width="22" height="2" fill="#9aa7b5" opacity="0.35"/>
+    <rect x="382" y="138" width="2" height="128" fill="#ffb45b" opacity="0.65"/>
+    <rect x="456" y="182" width="48" height="2" fill="#ffb45b" opacity="0.85"/>
+    <rect x="456" y="200" width="48" height="2" fill="#ffb45b" opacity="0.42"/>
+    <rect x="456" y="218" width="34" height="2" fill="#5cd9e8" opacity="0.5"/>
+    <rect x="80" y="206" width="24" height="2" fill="#438aff" opacity="0.45"/>
+  </g>
+
+  <!-- Beacon dots -->
+  <circle cx="312" cy="74" r="3" fill="#ffb45b"/>
+  <circle cx="395" cy="114" r="2.2" fill="#5cd9e8"/>
+
+  <!-- Foreground ground mask -->
+  <rect x="0" y="330" width="640" height="70" fill="#070a10"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2.2" fill="#9aa7b5">
+    <text x="28" y="34" fill="#f3f5f7" opacity="0.9">03 / METROPOLIS</text>
+    <text x="612" y="34" text-anchor="end">SKYLINE SYSTEMS</text>
+    <text x="28" y="370" fill="#ffb45b" opacity="0.9">CITY OF WHAT'S NEXT</text>
+    <text x="612" y="370" text-anchor="end">#FFB45B</text>
+  </g>
+</svg>

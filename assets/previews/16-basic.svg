@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <rect width="640" height="400" fill="#fae3e2"/>
+
+  <!-- Warm ivory inner sheet -->
+  <rect x="28" y="28" width="584" height="344" fill="#fdf8f5" stroke="#ff5400" stroke-opacity="0.28" stroke-width="1.2"/>
+
+  <!-- Bold Swiss-blush architectural composition -->
+  <rect x="52" y="76" width="236" height="236" fill="#ff5400"/>
+  <circle cx="170" cy="194" r="68" fill="#fdf8f5"/>
+  <circle cx="170" cy="194" r="24" fill="#000000"/>
+
+  <!-- Minimal clean editorial skeleton on right -->
+  <g fill="#000000">
+    <rect x="322" y="96" width="234" height="20" rx="2"/>
+    <rect x="322" y="132" width="168" height="20" rx="2" fill="#ff5400"/>
+    <rect x="322" y="182" width="248" height="6" rx="1" opacity="0.28"/>
+    <rect x="322" y="200" width="218" height="6" rx="1" opacity="0.2"/>
+    <rect x="322" y="218" width="192" height="6" rx="1" opacity="0.2"/>
+    <rect x="322" y="264" width="126" height="36" rx="18" fill="#000000"/>
+    <text x="385" y="286" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1.8" fill="#fdf8f5">LIVE SITE</text>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2.2" fill="#000000">
+    <text x="48" y="56" fill="#ff5400">16 / FOUNDATION</text>
+    <text x="592" y="56" text-anchor="end" opacity="0.55">ESSENTIAL</text>
+    <text x="48" y="348" opacity="0.78">BASIC PORTFOLIO THEME</text>
+    <text x="592" y="348" text-anchor="end" fill="#ff5400">#FF5400</text>
+  </g>
+</svg>

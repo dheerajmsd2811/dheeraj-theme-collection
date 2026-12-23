@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <radialGradient id="void" cx="50%" cy="50%" r="72%">
+      <stop offset="0%" stop-color="#0d121f"/>
+      <stop offset="58%" stop-color="#05070d"/>
+      <stop offset="100%" stop-color="#030408"/>
+    </radialGradient>
+    <radialGradient id="aurora" cx="44%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#ffab58" stop-opacity="0.34"/>
+      <stop offset="40%" stop-color="#9d72ff" stop-opacity="0.24"/>
+      <stop offset="76%" stop-color="#4cd9ec" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#05070d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#void)"/>
+  <rect width="640" height="400" fill="url(#aurora)"/>
+
+  <!-- Fractured celestial memory eclipse -->
+  <g transform="translate(320 198)">
+    <!-- Outer drifting arc fragments -->
+    <path d="M-112 -46 A120 120 0 0 1 78 -91" fill="none" stroke="#ffab58" stroke-width="2" stroke-linecap="round"/>
+    <path d="M108 -52 A120 120 0 0 1 82 88" fill="none" stroke="#9d72ff" stroke-width="2" stroke-linecap="round" opacity="0.88"/>
+    <path d="M44 112 A120 120 0 0 1 -104 60" fill="none" stroke="#4cd9ec" stroke-width="1.6" stroke-linecap="round" opacity="0.72"/>
+    <path d="M-120 22 A120 120 0 0 1 -118 -20" fill="none" stroke="#2dd4bf" stroke-width="1.4" stroke-linecap="round" opacity="0.62"/>
+
+    <!-- Inner eclipsed memory disc -->
+    <circle r="76" fill="#05070d" stroke="#f4f1ea" stroke-opacity="0.16" stroke-width="1"/>
+    <!-- Floating shard triangles -->
+    <polygon points="-148,-82 -128,-96 -122,-70" fill="#ff7a48" fill-opacity="0.7"/>
+    <polygon points="140,62 162,48 156,78" fill="#9d72ff" fill-opacity="0.68"/>
+    <polygon points="104,-118 118,-102 92,-98" fill="#2dd4bf" fill-opacity="0.68"/>
+    <!-- Inner horizon crescent -->
+    <path d="M-54 10 Q0 -26 54 10" fill="none" stroke="#ffab58" stroke-opacity="0.65" stroke-width="1.3"/>
+    <circle cx="0" cy="-12" r="4" fill="#f4f1ea"/>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2.2" fill="#f4f1ea">
+    <text x="28" y="34" opacity="0.9">15 / ATLAS</text>
+    <text x="612" y="34" text-anchor="end" opacity="0.55">UNREMEMBERED</text>
+    <text x="28" y="370" fill="#ffab58">WORLD THAT FORGOT</text>
+    <text x="612" y="370" text-anchor="end" opacity="0.58">#9D72FF</text>
+  </g>
+</svg>
