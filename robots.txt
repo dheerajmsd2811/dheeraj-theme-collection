@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dheeraj-theme-collection.vercel.app/sitemap.xml
